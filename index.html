@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Student sign in · Hindi lessons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/hindi-student-portal/assets/portal.css">
+</head>
+<body>
+  
+  <main class="landing">
+  <div class="landing-card">
+    <p class="kicker">हिंदी · Hindi lessons</p>
+    <h1>Your lesson space</h1>
+    <p class="muted">Homework, progress, your words and this week's learning, in one place. Open the link Akshit sent you, then type your password.</p>
+    <form class="code-form" onsubmit="event.preventDefault(); var c=this.code.value.trim().toLowerCase().replace(/[^a-f0-9]/g,''); if(c) location.href='/hindi-student-portal/s/'+c+'/';">
+      <label for="code">Lost the link? Type your student code</label>
+      <div class="row"><input id="code" name="code" autocomplete="off" spellcheck="false" placeholder="e.g. 3f9a1c0d2b7e4a"><button type="submit">Go</button></div>
+    </form>
+  </div>
+</main>
+
+  
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>window.lucide && lucide.createIcons();</script>
+</body>
+</html>
